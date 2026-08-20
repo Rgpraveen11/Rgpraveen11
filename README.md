@@ -1,5 +1,5 @@
 # 💫 About Me:
-Full-Stack Web Development & AI-powered projects<br>Open-source, MERN Stack & AI projects<br>Advanced Backend Development & System Design<br>Advanced MERN Stack, AI Integration & Cloud Deployment<br>JavaScript, React, Node.js, MongoDB & Web Development,Promt enginnering,LLM<br>I love turning ideas into real-world projects 
+MERN-Stack Web Development & AI-Prompt Engineering projects<br>Open-source, MERN Stack & AI projects<br>Advanced Backend Development & System Design<br>Advanced MERN Stack, AI Integration & Cloud Deployment<br> Html, Css ,JavaScript, React.js, Node.js, MongoDB & Web Development, Prompt engineering, LLM<br>I love turning ideas into real-world projects 
 
 
 ## 🌐 Socials:
